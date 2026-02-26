@@ -1,0 +1,51 @@
+{
+  "id": "local-kb",
+  "name": "Local Knowledge Base",
+  "description": "Search your local research papers, code, and experiment records via vector similarity",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "openaiApiKey": {
+        "type": "string",
+        "description": "OpenAI API key for embeddings. Defaults to OPENAI_API_KEY env var."
+      },
+      "dbPath": {
+        "type": "string",
+        "description": "Path to LanceDB directory (default: ~/.openclaw/kb/lancedb)"
+      },
+      "embeddingModel": {
+        "type": "string",
+        "description": "OpenAI embedding model (default: text-embedding-3-small)"
+      },
+      "defaultLimit": {
+        "type": "number",
+        "description": "Default number of results per search (default: 4)"
+      }
+    },
+    "required": []
+  },
+  "uiHints": {
+    "openaiApiKey": {
+      "label": "OpenAI API Key",
+      "sensitive": true,
+      "placeholder": "sk-proj-... (or use ${OPENAI_API_KEY})",
+      "help": "Used for embedding queries. Same key as memory-lancedb plugin."
+    },
+    "dbPath": {
+      "label": "Database Path",
+      "placeholder": "~/.openclaw/kb/lancedb",
+      "advanced": true
+    },
+    "embeddingModel": {
+      "label": "Embedding Model",
+      "placeholder": "text-embedding-3-small",
+      "advanced": true
+    },
+    "defaultLimit": {
+      "label": "Default Result Count",
+      "placeholder": "4",
+      "advanced": true
+    }
+  }
+}

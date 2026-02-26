@@ -1,0 +1,24 @@
+{
+  "name": "local-kb",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin: local knowledge base for research papers, code, and experiment records",
+  "license": "MIT",
+  "author": "Phoenizard",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "src/",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "dependencies": {
+    "@lancedb/lancedb": "^0.26.2",
+    "@sinclair/typebox": "0.34.48",
+    "openai": "^6.25.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
